@@ -1,0 +1,181 @@
+=== Inverted Index (Word -> Doc:Frequency) ===
+accurate -> ml1.txt:1
+additional -> ml1.txt:1, ml2.txt:1
+algorithm -> ml1.txt:3
+amount -> ml1.txt:1
+application -> devops2.txt:1, ml1.txt:1
+approach -> devops1.txt:1
+article -> ml1.txt:1
+artificial -> ml1.txt:1
+automat -> devops1.txt:1, devops2.txt:1
+automate -> devops1.txt:1
+automatical -> devops2.txt:1
+automation -> devops1.txt:2
+ball -> sports.txt:2
+basic -> devops2.txt:1
+branch -> ml1.txt:1
+build -> devops1.txt:1, devops2.txt:2
+builtin -> devops1.txt:1
+call -> ml1.txt:1
+category -> ml1.txt:1
+caus -> devops2.txt:1
+cd -> devops2.txt:1
+change -> devops2.txt:1
+characteristic -> ml1.txt:1
+ci -> devops2.txt:1
+classify -> ml2.txt:1
+cluster -> ml2.txt:1
+cod -> devops1.txt:1
+code -> devops1.txt:1, devops2.txt:3
+collaborative -> devops1.txt:1, devops2.txt:1
+combination -> devops1.txt:1
+combine -> ml1.txt:1
+computer -> ml1.txt:1
+consistency -> devops2.txt:1
+continuou -> devops1.txt:1, devops2.txt:1
+continuous -> devops1.txt:1, devops2.txt:2
+core -> ml2.txt:1
+cricket -> sports.txt:3
+cycle -> devops1.txt:1
+data -> ml1.txt:3, ml2.txt:3
+day -> devops1.txt:1
+decisionmak -> ml2.txt:1
+delay -> devops1.txt:1, devops2.txt:1
+deliver -> ml1.txt:1
+delivery -> devops1.txt:3, devops2.txt:1
+deploy -> devops1.txt:1, devops2.txt:1
+deployment -> devops1.txt:2
+detect -> devops1.txt:1
+dev -> devops2.txt:1
+develop -> devops2.txt:1, ml1.txt:1
+developer -> devops1.txt:1
+development -> devops1.txt:1, devops2.txt:3
+devop -> devops1.txt:4, devops2.txt:4
+dimensionality -> ml2.txt:1
+divid -> ml2.txt:1
+docker -> devops1.txt:1
+due -> devops1.txt:1
+element -> ml1.txt:1
+enabl -> devops1.txt:1
+entire -> devops1.txt:1
+error -> devops1.txt:2, ml2.txt:1
+experience -> ml1.txt:2
+explicit -> ml1.txt:1
+explore -> ml1.txt:1
+failure -> devops1.txt:1
+fast -> devops1.txt:1, ml1.txt:1
+faster -> devops1.txt:1
+feedback -> devops2.txt:1
+find -> ml2.txt:1
+fix -> devops2.txt:1
+flow -> devops2.txt:1
+focuse -> ml1.txt:1
+follow -> ml1.txt:1
+football -> sports2.txt:2
+frequent -> devops1.txt:1
+future -> devops2.txt:1, ml1.txt:1
+gather -> devops2.txt:1
+general -> ml1.txt:1
+get -> ml1.txt:1
+git -> devops1.txt:1
+goal -> devops1.txt:1
+ground -> sports2.txt:1
+group -> ml2.txt:1
+handl -> devops1.txt:1
+help -> ml1.txt:2
+hour -> devops1.txt:1
+human -> ml1.txt:1
+iac -> devops2.txt:1
+ideal -> ml2.txt:1
+important -> ml1.txt:1
+improve -> devops2.txt:1, ml1.txt:2
+infrastructure -> devops2.txt:1
+instead -> devops1.txt:1
+integrat -> devops2.txt:1
+intelligence -> ml1.txt:1
+issue -> devops1.txt:1
+it’ -> devops1.txt:1
+jenkin -> devops1.txt:1
+kubernete -> devops1.txt:1
+label -> ml2.txt:1
+lack -> devops1.txt:1
+launch -> devops2.txt:1
+lead -> devops1.txt:1
+learn -> ml1.txt:15, ml2.txt:7
+let -> ml1.txt:1
+life -> devops1.txt:1
+like -> devops1.txt:1, ml1.txt:1, ml2.txt:1
+machine -> ml1.txt:9, ml2.txt:1
+main -> ml1.txt:1, ml2.txt:1
+manag -> devops2.txt:1
+manage -> devops2.txt:1
+manual -> devops1.txt:2
+massive -> ml1.txt:1
+maximize -> ml2.txt:1
+miscommunication -> devops2.txt:1
+ml -> ml1.txt:1
+model -> ml1.txt:1, ml2.txt:1
+modern -> devops1.txt:1, devops2.txt:1
+monitor -> devops1.txt:1, devops2.txt:1
+new -> ml2.txt:1
+op -> devops2.txt:1
+operation -> devops1.txt:2, devops2.txt:2
+opportunitie -> ml1.txt:1
+past -> ml1.txt:1
+pattern -> ml2.txt:1
+performance -> ml1.txt:1
+predict -> ml1.txt:1, ml2.txt:1
+previou -> ml1.txt:1
+problem -> devops2.txt:1
+proces -> devops1.txt:2
+production -> devops1.txt:1
+profitable -> ml1.txt:1
+programm -> ml1.txt:1
+reduce -> devops1.txt:1
+reduction -> ml2.txt:1
+reinforcement -> ml1.txt:1, ml2.txt:2
+release -> devops1.txt:1, devops2.txt:1
+repeatability -> devops2.txt:1
+requirement -> ml1.txt:1
+result -> ml1.txt:1
+reward -> ml2.txt:1
+run -> devops2.txt:1
+selfsupervis -> ml2.txt:1
+semisupervis -> ml1.txt:1, ml2.txt:1
+separate -> devops1.txt:1, devops2.txt:1
+server -> devops1.txt:1
+set -> devops2.txt:1
+setup -> devops1.txt:1
+simple -> ml1.txt:1
+single -> devops2.txt:1
+slow -> devops1.txt:1, devops2.txt:1
+software -> devops1.txt:6, devops2.txt:4
+special -> ml1.txt:1
+specific -> ml1.txt:1
+sports -> sports.txt:5, sports2.txt:3
+supervis -> ml1.txt:2, ml2.txt:2
+system -> devops2.txt:1, ml1.txt:2
+task -> ml2.txt:1
+taskin -> ml1.txt:1
+teache -> ml1.txt:1
+team -> devops1.txt:3, devops2.txt:6
+test -> devops1.txt:3, devops2.txt:1
+think -> ml1.txt:1
+three -> ml2.txt:1
+time -> ml1.txt:1
+tool -> devops1.txt:1
+train -> ml1.txt:1, ml2.txt:1
+trial -> ml2.txt:1
+two -> devops1.txt:1, ml2.txt:1
+type -> ml1.txt:4, ml2.txt:2
+understand -> devops2.txt:1, ml1.txt:1
+unlabel -> ml2.txt:1
+unseen -> ml2.txt:1
+unsupervis -> ml1.txt:2, ml2.txt:2
+us -> devops1.txt:1, devops2.txt:1
+variou -> ml1.txt:1
+way -> devops2.txt:1
+word -> devops1.txt:1, ml1.txt:1
+work -> devops1.txt:1, devops2.txt:5
+write -> devops2.txt:1
+=============================================
